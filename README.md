@@ -195,7 +195,7 @@ EcoVision/
 ### 1. Clone & set up environment
 
 ```bash
-git clone https://github.com/Aadi2104/EcoVision.git
+git clone https://github.com/Aadi2104/eco-vision.git
 cd EcoVision
 
 python -m venv .venv
